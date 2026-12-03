@@ -26,7 +26,7 @@ python3 ./dreamina-draft.py <API_TOKEN> <EMAIL> "Pretty lady dancing" --ratio=9:
 |---|---|---|
 | `--ratio` | `21:9`, `16:9`, `4:3`, `1:1`, `3:4`, `9:16` | `16:9` |
 | `--duration` | 4 to 30 seconds | 5 |
-| `--resolution` | `1080p`, or `4k` on a Canadian account | `1080p` |
+| `--resolution` | `1080p` or `4k` | `1080p` |
 | `--yes` | make the full-quality video without asking | ask |
 
 Say no and the script prints the draft's `jobid`. Dreamina keeps a draft for 14 days, so you can turn it into full quality later with `POST /videos/full-quality` and that `jobid`. Prices for the draft and every resolution are in the [cost calculator](https://useapi.net/docs/start-here/setup-dreamina?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#cost-calculator).

@@ -17,7 +17,7 @@ EMAIL       the email of a Dreamina account connected to useapi.net, see https:/
 PROMPT      what the video shows
 --ratio       21:9, 16:9, 4:3, 1:1, 3:4 or 9:16 (default 16:9)
 --duration    4 to 30 seconds (default 5)
---resolution  of the full-quality video: 1080p (default) or 4k (Canadian accounts only)
+--resolution  of the full-quality video: 1080p (default) or 4k
 --yes         make the full-quality video without asking
 
 Example:

@@ -62,11 +62,11 @@ const urlImages = 'https://api.useapi.net/v1/dreamina/images';
 const urlImagesJob = 'https://api.useapi.net/v1/dreamina/images/';
 const urlAssets = 'https://api.useapi.net/v1/dreamina/assets/';
 
-// Image models of POST /images. Some are CA-region only (seedream-5.0-pro, seedream-4.7, nano-banana).
+// Image models of POST /images. seedream-5.0-flash is US only; seedream-5.0-lite, seedream-4.7 and seedream-3.1 are CA only.
 // See https://useapi.net/docs/api-dreamina-v1/post-dreamina-images#models
-const SUPPORTED_MODELS = ['seedream-4.6', 'seedream-5.0-lite', 'seedream-4.0', 'seedream-5.0-pro', 'seedream-4.7',
-    'seedream-4.5', 'seedream-4.1', 'seedream-3.0', 'nano-banana', 'gpt-image-2', 'gpt-image-2.5-flare',
-    'gpt-image-2.5-sunburst', 'nano-banana-pro'];
+const SUPPORTED_MODELS = ['seedream-5.5', 'seedream-5.0-pro', 'seedream-5.0-flash', 'seedream-5.0-lite', 'seedream-4.7',
+    'seedream-4.6', 'seedream-4.5', 'seedream-4.1', 'seedream-4.0', 'seedream-3.1', 'seedream-3.0', 'gpt-image-2',
+    'gpt-image-2.5-flare', 'gpt-image-2.5-sunburst', 'nano-banana-pro', 'nano-banana-2.1'];
 
 // Supported image extensions mapped to their upload Content-Type.
 // See https://useapi.net/docs/api-dreamina-v1/post-dreamina-assets-account
