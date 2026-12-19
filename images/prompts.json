@@ -12,6 +12,6 @@
         "model": "seedream-4.6",
         "imageRef_1": "./reference.jpeg",
         "imageStrength": 0.6,
-        "prompt": "Restyle the reference photo as a watercolor illustration. imageRef_1..imageRef_6 take local image files, which are uploaded for you. Models on CA-region accounts only: seedream-5.0-lite, seedream-4.7, seedream-3.1, nano-banana-3, gpt-image-2.6-flare, gpt-image-2.6-sunburst."
+        "prompt": "Restyle the reference photo as a watercolor illustration. imageRef_1..imageRef_6 take local image files, which are uploaded for you. Models on CA-region accounts only: seedream-5.0-lite, seedream-4.7, seedream-3.1, nano-banana-3, gpt-image-2.6-flare, gpt-image-2.6-sunburst, muse-image-2."
     }
 ]
