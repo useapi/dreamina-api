@@ -102,7 +102,7 @@ More answers: [Dreamina API questions](https://useapi.net/docs/api-dreamina-v1?u
 
 - [How to Generate AI Video with Seedance 2.5 and 2.0 via the Dreamina API](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api): text-to-video and first/last-frame image-to-video on Seedance 2.5 and 2.0
 - [How to Draft Seedance 2.5 Videos at 480p and Finish Them in 1080p or 4K](https://useapi.net/docs/articles/dreamina-seedance-2-5-draft?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api): a cheap 480p draft, then the same video in full quality
-- [Seedance 2.0 and 2.5 API Pricing: Every Route, Compared](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api): the Dreamina route next to PixVerse, Runway, MiniMax and the official API
+- [Seedance 2.0 and 2.5 API Pricing: Every Route, Compared](https://useapi.net/docs/articles/seedance-2-api-pricing?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api): the Dreamina route next to PixVerse, Runway, MiniMax and the official API. Video: [Seedance 2.0 with a photo, a reference video and audio, Mini vs Fast vs Standard](https://youtube.com/shorts/apUc3lXrY_4)
 
 ## About useapi.net
 
