@@ -142,7 +142,7 @@ Yes, through useapi.net. The useapi.net Dreamina API makes Seedance videos, Seed
 
 ### How much does the Dreamina API cost?
 
-Through useapi.net, a 5-second Seedance 2.0 Fast video at 720p costs $0.37 on US Advanced, against $0.60 on ByteDance's [BytePlus ModelArk](https://docs.byteplus.com/en/docs/modelark/model-pricing), and Seedance 2.0 Mini costs $0.23 against $0.38 (as of December 2026). There is no $30 to pay to BytePlus first. The [Prices](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#services=dreamina) page has every model on every plan.
+Through useapi.net, a 5-second Seedance 2.0 Fast video at 720p costs $0.37 on US Advanced, against $0.60 on ByteDance's [BytePlus ModelArk](https://docs.byteplus.com/en/docs/modelark/model-pricing), and Seedance 2.0 Mini costs $0.23 against $0.38 (as of December 2026). There is no $30 to pay to BytePlus first. The [Prices](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#services=dreamina) page has every model on every plan. The [price calculator](https://useapi.net/prices?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#calculator) works out the cost of your own request.
 
 ### Is there a Dreamina API key?
 
