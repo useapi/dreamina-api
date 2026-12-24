@@ -46,6 +46,8 @@ python3 ./dreamina-speech.py <API_TOKEN> [ACCOUNT] --voices
 
 The two texts in `prompts.json` cost 4 credits on a US account and 6 on a Canada account. The texts of a conversation are counted together. API access is a flat [useapi.net subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api), with no charge for each call from us.
 
+To dub a video, change its music or make a sound from a description, see [How to Dub a Video and Change Its Music with the Seed Audio 1.5 API](https://useapi.net/docs/articles/seed-audio-1-5-api?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api).
+
 ---
 
 Support: [Discord](https://discord.gg/w28uK3cnmF) · [Telegram](https://t.me/use_api) · [YouTube](https://www.youtube.com/@useapi-net)

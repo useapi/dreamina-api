@@ -36,6 +36,8 @@ python3 ./dreamina-music.py <API_TOKEN> [ACCOUNT] [PROMPTS_FILE]
 | `mureka-v8` | Canada | 16 with your own lyrics, 105 without |
 | `elevenlabs-music-2.5` | US | 100 |
 
+Hear a [MiniMax Music 3.0 song with our lyrics and a Mureka V8 song](https://useapi.net/docs/articles/seed-audio-1-5-api?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#when-you-need-a-whole-song) made with this call.
+
 Which fields each model takes, and how long the texts can be, is on [POST /music](https://useapi.net/docs/api-dreamina-v1/post-dreamina-music?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api). To make songs on a Mureka or MiniMax account of your own, see [mureka-api](https://github.com/useapi/mureka-api) and [minimax-api](https://github.com/useapi/minimax-api).
 
 ---
