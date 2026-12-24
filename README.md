@@ -62,13 +62,15 @@ Dreamina has US accounts and Canada accounts, and each region has its own models
 
 ## Examples
 
-The video and image examples read a list of prompts from `prompts.json`, submit them through the useapi.net Dreamina API, and download every result, so you can queue a batch and come back to the winners. [`seedance-draft/`](./seedance-draft) makes one draft and its full-quality video. [`images/`](./images) and [`seedance-draft/`](./seedance-draft) ship both a Node.js (`.mjs`) and a Python (`.py`) script, with no dependencies to install.
+The video, image, speech and music examples read a list of prompts from `prompts.json`, submit them through the useapi.net Dreamina API, and download every result, so you can queue a batch and come back to the winners. [`seedance-draft/`](./seedance-draft) makes one draft and its full-quality video. [`images/`](./images), [`speech/`](./speech), [`music/`](./music) and [`seedance-draft/`](./seedance-draft) ship both a Node.js (`.mjs`) and a Python (`.py`) script, with no dependencies to install.
 
 | Example | What it does | Tutorial |
 |---|---|---|
 | [`seedance-video/`](./seedance-video) | Batch-generate Seedance 2.5 and 2.0 video: text-to-video and first/last-frame image-to-video | [How to Generate AI Video with Seedance 2.5 and 2.0 via the Dreamina API](https://useapi.net/docs/articles/dreamina-bash?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) |
 | [`seedance-draft/`](./seedance-draft) | Make a 480p Seedance 2.5 draft, watch it, then turn the same video into 1080p or 4K (Node.js and Python) | [How to Draft Seedance 2.5 Videos at 480p and Finish Them in 1080p or 4K](https://useapi.net/docs/articles/dreamina-seedance-2-5-draft?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) |
 | [`images/`](./images) | Batch-generate Seedream, Nano Banana and GPT Image pictures, with optional reference images (Node.js and Python) | [POST /images](https://useapi.net/docs/api-dreamina-v1/post-dreamina-images?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) |
+| [`speech/`](./speech) | Turn texts into speech with ElevenLabs, MiniMax Speech, Seed Audio and Seed TTS, one voice or a conversation (Node.js and Python) | [POST /speech](https://useapi.net/docs/api-dreamina-v1/post-dreamina-speech?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) |
+| [`music/`](./music) | Make songs from your lyrics or a description with MiniMax Music 3.0, Mureka V8 and ElevenLabs Music (Node.js and Python) | [POST /music](https://useapi.net/docs/api-dreamina-v1/post-dreamina-music?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) |
 
 Seedance 2.6, 2.5 and 2.0 on Dreamina, PixVerse, Runway and MiniMax, with a sourced price dataset, are in [useapi/seedance-2-api](https://github.com/useapi/seedance-2-api).
 

@@ -1,0 +1,13 @@
+[
+    {
+        "voice": "Jessie",
+        "text": "[excited] The shop opens at nine tomorrow, and the first fifty guests get a free coffee!"
+    },
+    {
+        "conversation": [
+            { "voice": "Good Guy", "text": "Did you hear that?" },
+            { "voice": "Chill Girl", "text": "[laughs] It was only the cat." }
+        ],
+        "environment": "hall"
+    }
+]
