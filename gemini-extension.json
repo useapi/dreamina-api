@@ -1,7 +1,7 @@
 {
   "name": "useapi-dreamina",
   "version": "1.0.0",
-  "description": "Hosted Dreamina MCP server by useapi.net (15 tools): make Seedance video and images on your own Dreamina (CapCut) accounts, render drafts in full quality, upscale videos and smooth their frame rate. Third-party paid service, not affiliated with ByteDance, CapCut or Dreamina.",
+  "description": "Hosted Dreamina MCP server by useapi.net (22 tools): make Seedance video, images, speech and music on your own Dreamina (CapCut) accounts, clone voices, dub videos, render drafts in full quality, upscale videos and smooth their frame rate. Third-party paid service, not affiliated with ByteDance, CapCut or Dreamina.",
   "contextFileName": "GEMINI.md",
   "settings": [
     {

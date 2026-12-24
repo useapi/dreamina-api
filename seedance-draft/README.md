@@ -1,6 +1,6 @@
 # Seedance 2.5 draft to 1080p or 4K — Dreamina API (Node.js and Python)
 
-Make a cheap 480p Seedance 2.5 draft with your [Dreamina subscription](https://dreamina.capcut.com/pricing/dreamina-price) through the [Dreamina API](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) by [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api), watch it, then turn that same draft into a 1080p video, or 4K on a Canadian account. The full-quality video keeps the draft's shot, motion and timing, so you pay for full quality only for the take you like.
+Make a cheap 480p Seedance 2.5 draft with your [Dreamina subscription](https://dreamina.capcut.com/pricing/dreamina-price) through the [Dreamina API](https://useapi.net/docs/api-dreamina-v1?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api) by [useapi.net](https://useapi.net/?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api), watch it, then turn that same draft into a 1080p or 4K video. It works on US and Canada accounts. The full-quality video keeps the draft's shot, motion and timing, so you pay for full quality only for the take you like.
 
 Full walkthrough with real videos: [How to Draft Seedance 2.5 Videos at 480p and Finish Them in 1080p or 4K](https://useapi.net/docs/articles/dreamina-seedance-2-5-draft?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api)
 
