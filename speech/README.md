@@ -44,7 +44,7 @@ python3 ./dreamina-speech.py <API_TOKEN> [ACCOUNT] --voices
 | `seed-audio-1.5` | Canada | 34 for a minute of speech. The account needs 204 free credits when the job starts |
 | `seed-audio-1.0` | Canada | 15 for a request |
 
-The two texts in `prompts.json` cost 4 credits on a US account and 6 on a Canada account. The texts of a conversation are counted together. API access is a flat [useapi.net subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api), with no charge for each call from us.
+The two texts in `prompts.json` cost 4 credits on a US account and 6 on a Canada account. The texts of a conversation are counted together. [Listen to the conversation](https://media.useapi.net/dreamina/2026-12-23-speech-example/dreamina-elevenlabs-v3-conversation.mp3) (MP3, 4 seconds), here made with `elevenlabs-v3`, a cloned second voice and no `environment`. API access is a flat [useapi.net subscription](https://useapi.net/docs/subscription?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api), with no charge for each call from us.
 
 To dub a video, change its music or make a sound from a description, see [How to Dub a Video and Change Its Music with the Seed Audio 1.5 API](https://useapi.net/docs/articles/seed-audio-1-5-api?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api).
 

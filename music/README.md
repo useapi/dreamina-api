@@ -28,7 +28,7 @@ python3 ./dreamina-music.py <API_TOKEN> [ACCOUNT] [PROMPTS_FILE]
 - `lyrics`: your own words, with section names such as `[Verse]` and `[Chorus]`.
 - `vocal_gender`: `female` or `male`.
 - `instrumental`: `true` for music without a voice.
-- `model`: left out, the script takes the model of the account's country, `minimax-music-3.0` on Canada accounts and `elevenlabs-music-2.5` on US accounts.
+- `model`: left out, the script takes the model of the account's country, `minimax-music-3.0` on Canada accounts and `elevenlabs-music-2.5` on US accounts. The ready `prompts.json` names `minimax-music-3.0`, so on a US account change it.
 
 | Model | Accounts | Dreamina credits for a song |
 |---|---|---|
@@ -36,7 +36,10 @@ python3 ./dreamina-music.py <API_TOKEN> [ACCOUNT] [PROMPTS_FILE]
 | `mureka-v8` | Canada | 16 with your own lyrics, 105 without |
 | `elevenlabs-music-2.5` | US | 100 |
 
-Hear a [MiniMax Music 3.0 song with our lyrics and a Mureka V8 song](https://useapi.net/docs/articles/seed-audio-1-5-api?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api#when-you-need-a-whole-song) made with this call.
+Listen to songs from this call:
+
+- [Stay A While](https://media.useapi.net/dreamina/2026-12-20-seed-audio-article/song-minimax-stay-a-while.mp3) (MP3, 1:19), the request in `prompts.json`, on MiniMax Music 3.0
+- [Post-Rain Garden](https://media.useapi.net/dreamina/2026-12-20-seed-audio-article/song-mureka-post-rain-garden.mp3) (MP3, 3:40), on Mureka V8, which wrote the words itself. The `prompt`: "Gentle piano and strings, a hopeful slow song about a garden after rain, soft female voice"
 
 Which fields each model takes, and how long the texts can be, is on [POST /music](https://useapi.net/docs/api-dreamina-v1/post-dreamina-music?utm_source=github.com&utm_medium=referral&utm_campaign=dreamina-api). To make songs on a Mureka or MiniMax account of your own, see [mureka-api](https://github.com/useapi/mureka-api) and [minimax-api](https://github.com/useapi/minimax-api).
 

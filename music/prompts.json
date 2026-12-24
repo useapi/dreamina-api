@@ -1,7 +1,8 @@
 [
     {
-        "prompt": "Warm acoustic folk with fingerpicked guitar, soft brushes and a close female voice, unhurried, 90 BPM",
-        "lyrics": "[Verse]\nMorning light on the window pane\nCoffee steam and gentle rain\nYour old coat on the kitchen chair\nHalf a song still in the air\n\n[Chorus]\nStay a while, stay a while\nLet the kettle sing\nStay a while, stay a while\nWe don't need a thing",
+        "model": "minimax-music-3.0",
+        "prompt": "Soft acoustic folk with a warm guitar, calm and close",
+        "lyrics": "[Verse]\nMorning light on the window pane\nCoffee steam and gentle rain\n[Chorus]\nStay a while, stay a while",
         "vocal_gender": "female"
     }
 ]

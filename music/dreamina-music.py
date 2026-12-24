@@ -18,6 +18,8 @@ import urllib.request
 
 API = 'https://api.useapi.net/v1/dreamina'
 POLL_SECONDS = 10
+# Some servers refuse Python's default User-Agent.
+AGENT = {'User-Agent': 'dreamina-music.py'}
 # Without a "model" in prompts.json, the account's country decides.
 DEFAULT_MODEL = {'CA': 'minimax-music-3.0', 'US': 'elevenlabs-music-2.5'}
 
@@ -30,7 +32,7 @@ PROMPTS_FILE = os.path.abspath(sys.argv[3] if len(sys.argv) > 3 else os.path.joi
 
 def call(method, path, body=None):
     """Returns (status, parsed JSON answer)."""
-    headers = {'Authorization': f'Bearer {TOKEN}'}
+    headers = {**AGENT, 'Authorization': f'Bearer {TOKEN}'}
     data = None
     if body is not None:
         headers['Content-Type'] = 'application/json'
@@ -44,6 +46,11 @@ def call(method, path, body=None):
             return e.code, json.loads(e.read() or b'{}')
         except ValueError:
             return e.code, {}
+
+
+def download(url, file):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT)) as res, open(file, 'wb') as f:
+        f.write(res.read())
 
 
 def refused(what, status, body):
@@ -107,7 +114,7 @@ def main():
             for n, song in enumerate(done['response']['audio'], 1):
                 base = os.path.join(os.path.dirname(PROMPTS_FILE), f'dreamina-music-{i}-{n}')
                 file = f'{base}.{song.get("format") or "mp3"}'
-                urllib.request.urlretrieve(song['audioUrl'], file)
+                download(song['audioUrl'], file)
                 if song.get('lyrics'):
                     with open(f'{base}.txt', 'w', encoding='utf-8') as f:
                         f.write(f'{song.get("title") or ""}\n\n{song["lyrics"]}\n')

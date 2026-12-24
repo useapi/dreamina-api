@@ -20,6 +20,8 @@ import urllib.request
 API = 'https://api.useapi.net/v1/dreamina'
 DEFAULT_MODEL = 'elevenlabs-v4'
 POLL_SECONDS = 10
+# Some servers refuse Python's default User-Agent.
+AGENT = {'User-Agent': 'dreamina-speech.py'}
 
 ARGS = [a for a in sys.argv[1:] if a != '--voices']
 LIST_ONLY = '--voices' in sys.argv
@@ -32,7 +34,7 @@ PROMPTS_FILE = os.path.abspath(ARGS[2] if len(ARGS) > 2 else os.path.join(os.pat
 
 def call(method, path, body=None):
     """Returns (status, parsed JSON answer)."""
-    headers = {'Authorization': f'Bearer {TOKEN}'}
+    headers = {**AGENT, 'Authorization': f'Bearer {TOKEN}'}
     data = None
     if body is not None:
         headers['Content-Type'] = 'application/json'
@@ -46,6 +48,11 @@ def call(method, path, body=None):
             return e.code, json.loads(e.read() or b'{}')
         except ValueError:
             return e.code, {}
+
+
+def download(url, file):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=AGENT)) as res, open(file, 'wb') as f:
+        f.write(res.read())
 
 
 def refused(what, status, body):
@@ -149,7 +156,7 @@ def main():
                 raise RuntimeError(f'failed: {done.get("error")} (code {done.get("code")})')
             for n, sound in enumerate(done['response']['audio'], 1):
                 file = os.path.join(os.path.dirname(PROMPTS_FILE), f'dreamina-speech-{i}-{n}.{sound.get("format") or "mp3"}')
-                urllib.request.urlretrieve(sound['audioUrl'], file)
+                download(sound['audioUrl'], file)
                 print(f'  {sound["durationMs"] / 1000:.1f} s: {file}')
         except (RuntimeError, OSError) as e:
             print(f'#{i} {e}', file=sys.stderr)
